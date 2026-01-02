@@ -1,0 +1,131 @@
+baseURL: "https://blog.rhillier.dev"
+languageCode: "en-us"
+title: "Ryan Hillier"
+theme: hugo-profile
+
+# Disable things you don't need
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+
+Paginate: 3
+enableRobotsTXT: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+# Menu - we'll configure sections
+params:
+  title: "Ryan Hillier"
+  description:" Platform Engineer | Infrastructure | Homelab "
+
+  # Hero section
+  hero:
+    enable: true
+    title: "Ryan Hillier"
+    subtitle: "Data Center Engineer → Platform Engineering"
+    content: "Building production-grade homelab infrastructure and documenting the journey"
+    image: /images/hero.jpg  # Optional - add later
+    button:
+      enable: true
+      name: "View Homelab"
+      url: "#homelab"
+    socialLinks:
+      fontAwesomeIcons:
+        - icon: fab fa-github
+          url: https://github.com/YOUR-USERNAME
+        - icon: fab fa-linkedin
+          url: https://linkedin.com/in/YOUR-PROFILE
+      customIcons:
+        - icon: /fav.png
+          url: "mailto:contact@rhillier.dev"
+
+  # About section
+  about:
+    enable: true
+    title: "About Me"
+    image: "/images/me.png"  # Optional
+    content: |-
+     " Data Center Engineer in the Chicagoland area, transitioning to Platform/Infrastructure Engineering roles. 
+      
+      Building hands-on experience with production-grade infrastructure through homelab projects that demonstrate enterprise capabilities.
+     "
+    skills:
+      enable: true
+      title: "Technical Focus:"
+      items:
+        - "Infrastructure as Code (Terraform, Ansible)"
+        - "Container Orchestration (Kubernetes, Docker)"
+        - "Virtualization (Proxmox, VMware)"
+        - "Storage Systems (ZFS, TrueNAS)"
+        - "Linux Systems (RHEL/Rocky Linux)"
+        - "Network Architecture"
+
+  # Experience section
+  experience:
+    enable: true
+    title: "Projects"
+    items:
+      - job: "Homelab Infrastructure"
+        company: "Personal Project"
+        date: "2024 - Present"
+        content: |
+         " Production-grade homelab environment running critical family services and demonstrating platform engineering skills.
+          
+          - Proxmox virtualization with automated backups
+          - Self-hosted services (Immich, Jellyfin, Vaultwarden)
+          - Monitoring stack (Prometheus, Grafana)
+          - Cloudflare Tunnels for secure access
+         " 
+      - job: "Academic HPC Cluster"
+        company: "Personal Project"
+        date: "Planning Phase"
+        content: |
+         " Building free computational resources for PhD students at smaller universities.
+          
+          - 4x Dell PowerEdge R640 servers
+          - Kubernetes + Slurm hybrid architecture
+          - Ephemeral compute model
+          "
+  # Homelab section (custom)
+  projects:
+    enable: true
+    title: "Homelab"
+    items:
+      - title: V1.5 - Current State
+        content: Self-hosted services, automated backups, monitoring
+        image: /images/homelab.png  # Optional
+        badges:
+          - "Proxmox"
+          - "Docker"
+          - "ZFS"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/your-configs  # When you create it
+
+      - title: V2.0 - TrueNAS Build
+        content: Replacing QNAP with proper ZFS storage, VLAN segmentation
+        badges:
+          - "TrueNAS"
+          - "VLANs"
+          - "IaC"
+
+  # Blog section
+  blog:
+    enable: true
+
+  # Contact
+  contact:
+    enable: true
+    title: "Get in Touch"
+    content: Open to platform/infrastructure engineering opportunities
+    email: contact@rhillier.dev
+    btnName: Email me
+
+  footer:
+    socialNetworks:
+      github: https://github.com/YOUR-USERNAME
+      linkedin: https://linkedin.com/in/YOUR-PROFILE

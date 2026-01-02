@@ -1,0 +1,56 @@
+baseURL = "https://blog.rhillier.dev"
+languageCode = "en-us"
+title = "Ryan Hillier"
+theme = "hugo-profile"
+
+[params]
+  title = "Ryan Hillier"
+  description = "Data Center Administrator"
+  useBootstrapCDN = false
+  animate = true
+
+[params.theme]
+  disableThemeToggle = false
+  defaultTheme = "dark"
+
+[params.hero]
+  enable = true
+  title = "Ryan Hillier"
+  subtitle = "Data Center Administrator at NYU Langone Hospitial Group"
+  content = "Building production-grade homelab infrastructure"
+  image = "/images/profile.jpg"
+  
+  [params.hero.button]
+    enable = true
+    name = "View Homelab"
+    url = "/homelab"
+    download = false
+
+  [[params.hero.socialLinks.fontAwesomeIcons]]
+    icon = "fab fa-github"
+    url = "https://github.com/Project-Hillier"
+  
+  [[params.hero.socialLinks.fontAwesomeIcons]]
+    icon = "fab fa-linkedin"
+    url = "https://www.linkedin.com/in/-ryanhillier/"
+
+
+[params.about]
+  enable = true
+  title = "About Me"
+  content = "Starting my data center infrastructure with the USDA as a security cleared Data Center Engineer. Using my expereince and agressive curiousity to build out production-grade infrastructure through hands-on homelab projects."
+
+[params.footer]
+
+[[menu.main]]
+  name = "Blog"
+  url = "/posts"
+  weight = 1
+
+[[menu.main]]
+  name = "Homelab"
+  url = "/homelab"
+  weight = 2
+
+[markup.goldmark.renderer]
+  unsafe = true
